@@ -427,7 +427,7 @@ footer{background:var(--navy);color:#c5d4de;margin-top:20px}
   <div class="container search-wrap">
     <div class="site-search">
       <span class="search-icon">⌕</span>
-      <input id="site-search-input" type="search" placeholder="Search research, laboratories, technology entities, statutes, scientific events and ECR programmes..." autocomplete="off" aria-label="Search ICRI-STE website">
+      <input id="site-search-input" type="search" placeholder="Search research, laboratories, technology entities, statutes, scientific events and ECR programmes..." autocomplete="off" aria-label="Search ICRI-HEE website">
       <button type="button" id="site-search-btn">Search</button>
       <div id="search-results" class="search-results"></div>
     </div>
@@ -712,7 +712,7 @@ footer{background:var(--navy);color:#c5d4de;margin-top:20px}
       </article>
       <article class="card reveal">
         <div class="card-num">GOV</div>
-        <h3>ICRI-STE Statutes, Constitution &amp; Governance</h3>
+        <h3>ICRI-HEE Statutes, Constitution &amp; Governance</h3>
         <p>Access the dedicated portal for ICRI-HEE statutes, constitutional documents and governance information.</p>
         <a href="statutes-governance.html" class="link">Open Governance Portal →</a>
       </article>
@@ -727,7 +727,7 @@ footer{background:var(--navy);color:#c5d4de;margin-top:20px}
     <div class="section-head reveal">
       <div class="eyebrow">ICRI-HEE ECR Development</div>
       <h2>ECR Membership Validation</h2>
-      <p>Verify Early Career Researcher membership records issued through ICRI-STE.</p>
+      <p>Verify Early Career Researcher membership records issued through ICRI-HEE.</p>
     </div>
 
     <div class="portal reveal">
@@ -786,7 +786,7 @@ footer{background:var(--navy);color:#c5d4de;margin-top:20px}
       <a href="evaluator-portal.html">Evaluators Portal</a>
       <a href="ecr-membership.html">ECR Membership</a>
       <a href="statutes-governance.html">Statutes, Constitution &amp; Governance</a>
-      <a href="https://icriste.com/" target="_blank" rel="noopener">icriste.com</a>
+      <a href="https://icrihee.org/" target="_blank" rel="noopener">icrihee.org</a>
     </div>
   </div>
   <div class="copyright">© 2026 International Council for Research &amp; Innovation in Healthcare, Energy & Environment (ICRI-HEE). All rights reserved.</div>
@@ -794,7 +794,7 @@ footer{background:var(--navy);color:#c5d4de;margin-top:20px}
 
 <script>
 /* =========================
-   MAIN NAVIGATION
+  MAIN NAVIGATION
 ========================= */
 const menuBtn = document.getElementById("menu-btn");
 const mainNav = document.getElementById("main-nav");
@@ -827,7 +827,7 @@ document.addEventListener("keydown",event=>{if(event.key==="Escape"){
 }});
 
 /* =========================
-   SITE SEARCH
+  SITE SEARCH
 ========================= */
 const sitePages = [
   {title:"Scientific Events", text:"symposium seminars training webinars events", url:"#events"},
@@ -870,7 +870,7 @@ document.addEventListener("click",e=>{
 });
 
 /* =========================
-   REVEAL ANIMATION
+  REVEAL ANIMATION
 ========================= */
 const observer=new IntersectionObserver(entries=>{
   entries.forEach(entry=>{if(entry.isIntersecting)entry.target.classList.add("visible")});
@@ -878,7 +878,7 @@ const observer=new IntersectionObserver(entries=>{
 document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
 
 /* =========================
-   COMMON HELPERS
+  COMMON HELPERS
 ========================= */
 function getValue(record,keys){
   for(const key of keys){
@@ -914,8 +914,8 @@ function messageBox(id,message){
 }
 
 /* =========================
-   ECR MEMBERSHIP VALIDATION
-   Existing JSON field compatibility retained
+  ECR MEMBERSHIP VALIDATION
+  Existing JSON field compatibility retained
 ========================= */
 const DATA_URL="assets/ECR_Membership.joson";
 let membershipRecords=[];
@@ -972,8 +972,8 @@ function verifyMembership(){
 }
 
 /* =========================
-   CERTIFICATE VALIDATION
-   Existing JSON field compatibility retained
+  CERTIFICATE VALIDATION
+  Existing JSON field compatibility retained
 ========================= */
 const CERTIFICATE_DATA_URL="assets/certificates.json";
 let certificateRecords=[];
@@ -1030,7 +1030,7 @@ function verifyCertificate(){
 }
 
 /* =========================
-   RESEARCH ETHICS & BENEFITS
+  RESEARCH ETHICS & BENEFITS
 ========================= */
 const RESEARCH_ETHICS_DATA_URL="assets/Research_Ethics_Benefits.joson";
 
